@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="style.css"/>
+  <script src="script.js" defer></script>
+  <title>Calculadora Financeira</title>
+</head>
+
+<body>
+  <header>
+    <h1>Calculadora Básica + Planejador de Poupança</h1>
+  </header>
+
+    <main>
+        <div class="box_container">
+            <!-- calculadora básica -->
+            <section class="box">
+                <h2 class="titulo_box">Calculadora Básica</h2>
+
+                <div id="calculadora">
+                    <input id="display_calc" type="text" > <br> <br>
+                    
+                    <input class="button_calc" type="button" value="1" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="2" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="3" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="*" onclick="setNumero(this.value)">
+                    <br> <br>
+                    <input class="button_calc" type="button" value="4" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="5" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="6" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="-" onclick="setNumero(this.value)">
+                    <br> <br>
+                    <input class="button_calc" type="button" value="7" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="8" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="9" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="+" onclick="setNumero(this.value)">
+                    <br> <br>
+                    <input class="button_calc" type="button" value="/" onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="0" onclick="setNumero(this.value)"> 
+                    <input class="button_calc" type="button" value="." onclick="setNumero(this.value)">
+                    <input class="button_calc" type="button" value="=" id="igual" onclick="setIgual()">
+                    <br> <br>
+                    <input type="button" value="Limpar" id="limpar_calc" onclick="setLimpar()">
+                </div>
+            </section>
+
+            <!-- planejador de poupança -->
+            <section class="box">
+                <h2 class="titulo_box">Planejador de Poupança</h2>
+                <form>
+                    <div>
+                        <label class="perguntas">Objetivo financeiro (R$): </label> <br>
+                        <input class="respostas" id="objetivo" type="text" inputmode="decimal" placeholder="ex.: 10.000,00" required />
+                    </div>
+
+                    <div>
+                        <label class="perguntas">Valor inicial da poupança (R$): </label>
+                        <input class="respostas" id="inicial" type="text" inputmode="decimal" placeholder="ex.: 1.000,00" required />
+                    </div>
+
+                    <div>
+                        <label class="perguntas">Depósito mensal (R$): </label>
+                        <input class="respostas" id="deposito" type="text" inputmode="decimal" placeholder="ex.: 300,00" required />
+                    </div>
+
+                    <div>
+                        <label class="perguntas">Juros mensal (% ao mês): </label>
+                        <input class="respostas" id="juros" type="number" min="0" placeholder="ex.: 0,5" value="0" required />
+                    </div>
+                    
+                    <div>
+                        <label class="perguntas">Período (meses): </label>
+                        <input class="respostas" id="meses" type="number" min="1" step="1" placeholder="ex.: 24" required />
+                    </div>
+                    
+                    <div>
+                        <button type="submit"  id="calcular_planejador">Calcular</button> 
+                        <button type="button" id="limpar_planejador">Limpar</button>
+                    </div>
+                </form>
+                <div id="resumo_planejador"></div>
+
+                <details>
+                    <summary id="titulos_resultados" hidden>Ver evolução mês a mês</summary>
+                    <div>
+                        <table id="tabela">
+                            <thead>
+                                <tr>
+                                <th>Mês</th>
+                                <th>Saldo Inicial</th>
+                                <th>Juros do Mês</th>
+                                <th>Depósito</th>
+                                <th>Saldo Final</th>
+                                </tr>
+                            </thead>
+                            <tbody></tbody>
+                        </table>
+                    </div>
+                </details>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p> Feito e desenvolvido por Marco Zanandrea. &copy; 2025</p>
+    </footer>
+</body>
+</html>

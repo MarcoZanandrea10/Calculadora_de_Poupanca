@@ -1,0 +1,155 @@
+body {
+    background-color: #332F2B;
+}
+
+h1 {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #E17800;
+    font-size: 40px;
+    padding: 10px;
+    margin: 35px;
+}
+
+.box_container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 40px 0;
+    margin: 0 auto;
+}
+
+.box {
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+    background-color: #271808;
+    border-radius: 10px;
+    padding: 20px;
+    width: 350px;
+    min-height: 420px;
+}
+
+.titulo_box {
+    text-align: center;
+    color:#E17800;
+    padding: 3px;
+    margin: 12px;
+}
+
+#calculadora {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#display_calc {
+    background-color: #77726d;
+    color: white;
+    border-radius: 5px;
+    height: 45px;
+    width: 300px;
+    border: none;
+}
+
+.button_calc {
+    background-color: #fc9928ce;
+    color: white;
+    border-radius: 5px;
+    padding: 10px 15px;
+    height: 45px;
+    width: 65px;
+    cursor: pointer;
+    border: none;
+}
+
+.button_calc:hover {
+    background-color: #bd7420ce;
+}
+
+#limpar_calc {
+    background-color: #e17800ce;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 45px;
+    width: 150px;
+}
+
+#limpar_calc:hover {
+    background-color: #af5e01ce;
+}
+
+.perguntas {
+    color: white;
+    border-radius: 5px;
+    margin: 15px 0;
+    border-radius: 5px;
+    padding: 3px;
+    text-align: left;
+}
+
+.respostas {
+    background-color: #77726d;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin: 10px 0;
+    height: 20px;
+    width: 230px;
+}
+
+#calcular_planejador {
+    background-color: #e17800ce;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 45px;
+    width: 150px;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+#limpar_planejador {
+    background-color: #e17800ce;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    height: 45px;
+    width: 120px;
+    margin: 10px 0;
+    width: 150px;
+    padding: 10px;
+    margin: 10px 0;   
+}
+
+#resultados {
+    color: #e17800ce;
+    border-radius: 5px;
+    margin: 15px 0;
+    border-radius: 5px;
+    padding: 3px;
+    text-align: left;
+}   
+
+#resumo_planejador {
+    color: white;
+    margin: 15px 0;
+
+}
+
+#titulos_resultados {
+    color: #e17800ce;
+}
+
+#tabela {
+    color: white;
+    margin: 15px 0;
+}
+
+footer {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    color: #E17800;
+    margin: 15px;
+    padding: 10px;
+}
